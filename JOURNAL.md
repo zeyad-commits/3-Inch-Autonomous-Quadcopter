@@ -14,5 +14,8 @@ i will use my knowledge from being in A&M's vertical design team to take everyth
 2) Use ardupilot's pre-made throw mode and test it. If it is too sloppy, figure a way to tune it so that it stabilizes ASAP
 3) bench test camera and arduino uno q to do some YOLO based recognition
 4) start implementing basic camera follow features/basic autonomy such as go toward the object in front of it
-5) person following
-6) 
+5) person following??
+
+
+## December 17th - 6 hours
+  all parts ordered as of yesterday. Today I set up this github which took about an hour and a half. I will need to build a custom board to act as a media interface between the arduino uno q and the MIPI-CSI camera ribbon cable I have. the premade one is relatively cheap at 20$ on the arduino website but weighs a whopping 48 grams. That is why I am going to build my own to fit onto my build as good as possible while keeping weight to an absolute minimum. this is my first experience doing this.
