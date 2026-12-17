@@ -3,3 +3,16 @@
 ## Week One ~8 hours
 spent most of this past week back from break recovering and researching my part list. 
 lots of notion planning and learning about the importance of certain features on each part of the build.
+
+my plan for this first week was to create a vision and then buy parts that wouldnt end up becoming the bottlenecks in the end
+as of now, heres my vision: 3 inch ducted drone that can be armed by a button on the drone and then thrown, reorient on its own and then do whatever the program says to do; this could either be following a person which will be my first goal or just flying to a nearby object. later down the line i want to expiriment with audio input following the button press such as "ill throw you towards thing XYZ, follow it".
+
+# goal breakdown
+i will use my knowledge from being in A&M's vertical design team to take everything step by step
+
+1) build and tune the PID loop with all the sensors attached. Challenge here would be to make everything be balanced well and reduce EMI2
+2) Use ardupilot's pre-made throw mode and test it. If it is too sloppy, figure a way to tune it so that it stabilizes ASAP
+3) bench test camera and arduino uno q to do some YOLO based recognition
+4) start implementing basic camera follow features/basic autonomy such as go toward the object in front of it
+5) person following
+6) 
