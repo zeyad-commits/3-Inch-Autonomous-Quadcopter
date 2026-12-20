@@ -17,5 +17,7 @@ i will use my knowledge from being in A&M's vertical design team to take everyth
 5) person following??
 
 
-## December 17th - 6 hours
-  all parts ordered as of yesterday. Today I set up this github which took about an hour and a half. I will need to build a custom board to act as a media interface between the arduino uno q and the MIPI-CSI camera ribbon cable I have. the premade one is relatively cheap at 20$ on the arduino website but weighs a whopping 48 grams. That is why I am going to build my own to fit onto my build as good as possible while keeping weight to an absolute minimum. this is my first experience doing this.
+## December 17th - 3 hours
+  all parts ordered as of yesterday. Today I set up this github which took about an hour and a half. I will need to build a custom board to act as a media interface between the arduino uno q and the MIPI-CSI camera ribbon cable I have. the premade one is relatively cheap at 20$ on the arduino website but weighs a whopping 48 grams. That is why I am going to build my own to fit onto my build as good as possible while keeping weight to an absolute minimum. this is my first experience doing this. update: got home late; didn't complete
+## December 19th - X hours
+  same goal here today, try to learn how to use KiCad so that I can start the build. step one in my pcb design journey is knowing how the already existing arduino media carrier board transmits data and after talking with chatgpt for a bit...this project as the first intro to pcb is looking a little ambitious, but itll get done. I'm using chatgpt to help me conceptualize the full scope of this media carrier board and give me the necessary steps needed to actually undertake it, rather than just going in blind and wasting time.
