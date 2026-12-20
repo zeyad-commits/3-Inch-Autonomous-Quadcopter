@@ -10,6 +10,6 @@
 9) gps + compass
 10) downward optical flow + rangefinder (lidar)
 11) elrs reciever/transmitter
-12) propellors
+12) propellors 
 13) MISC straps, tape, etc... ~ $20
 
